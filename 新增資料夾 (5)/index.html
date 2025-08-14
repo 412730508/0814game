@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>猜圖遊戲</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <div class="container">
+            <h1>猜圖遊戲</h1>
+            
+            <div class="game-info">
+                <div class="score">分數: <span id="score">0</span></div>
+                <div class="current-question">題目: <span id="currentQuestion">1</span> / 27</div>
+            </div>
+            
+            <div class="canvas-container">
+                <canvas id="gameCanvas"></canvas>
+            </div>
+            
+            <div class="game-controls">
+                <input type="text" id="answerInput" placeholder="請輸入你的答案..." disabled>
+                <div class="button-group">
+                    <button id="correctBtn" disabled>✓ 正確</button>
+                    <button id="wrongBtn" disabled>✗ 錯誤</button>
+                </div>
+                <button id="nextBtn" style="display: none;">下一題</button>
+                <button id="startBtn">開始遊戲</button>
+            </div>
+            
+            <div class="progress">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="revealed-percentage">已公布: <span id="revealedPercent">0</span>%</div>
+            </div>
+            
+            <div class="game-over" id="gameOver" style="display: none;">
+                <h2>遊戲結束！</h2>
+                <p>最終分數: <span id="finalScore">0</span></p>
+                <button id="restartBtn">重新開始</button>
+            </div>
+        </div>
+        
+        <div class="video-sidebar">
+            <video controls loop muted>
+                <source src="8fa01afa-507d-44bb-9bbe-bcb03d0bebe6.mp4" type="video/mp4">
+                您的瀏覽器不支援影片播放。
+            </video>
+        </div>
+    </div>
+    
+    <div class="corner-video">
+        <video autoplay loop muted>
+            <source src="adfdf5a4-c44c-4615-a49c-805909ed5b2e.mp4" type="video/mp4">
+        </video>
+    </div>
+    
+    <div class="corner-video-right">
+        <video autoplay loop>
+            <source src="faa77958-e65c-485b-9831-847bb806e71b (1).mp4" type="video/mp4">
+        </video>
+    </div>
+    
+    <div class="corner-video-top-left">
+        <video autoplay loop muted>
+            <source src="c961e0c5-fa33-4618-b596-563595ed09aa.mp4" type="video/mp4">
+        </video>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
